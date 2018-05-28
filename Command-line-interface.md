@@ -1,9 +1,28 @@
-merge -o <output_file_path> input_file_location  [input_file_location …]
+Launch:
+load jar from place <https://github.com/JMMC-OpenDev/OITools/releases/tag/v2018.05.28>
+
+Call: go to the folder of the downloaded jar, then type in shell:
+java -cp ./oitools-TRUNK.jar fr.jmmc.oitools.OIFitsProcessor <parameters>
+
+
+Parameters are: <command> <options>
+
+Available commands are: merge, list, convert.
+
+For each options can have different usage:
+
+**merge** -o <output_file_path> input_file_location  [input_file_location …]
 	Input files have to be about one target, the same for all.
 	All Instruments and Arrays will be store in the output file. If same elements (same INSNAME or ARRNAME) are found in different file, the name of the second is changed by adding an index as suffix, and associated data are modified  to point on the new name.
 
-convert -o  <output_file_path> input_file_location
+**convert** -o  <output_file_path> input_file_location
 	Load the input file in OITools object and write these object into output file. By this way a cleaning of the file is done.
 
-list input_file_location  [input_file_location …]
+**list** input_file_location  [input_file_location …]
 	Display content of input file(s) in xml format
+
+sample:
+java -cp ./oitools-TRUNK.jar fr.jmmc.oitools.OIFitsProcessor list fileToList.oifits
+java -cp ./oitools-TRUNK.jar fr.jmmc.oitools.OIFitsProcessor convert -o convertedFile.oifits fileToConvert.oifits
+java -cp ./oitools-TRUNK.jar fr.jmmc.oitools.OIFitsProcessor merge -o mergedFile.oifits file1.oifits file2.oifits
+
