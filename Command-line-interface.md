@@ -1,5 +1,5 @@
-Launch:
-load jar from place <https://github.com/JMMC-OpenDev/OITools/releases/tag/v2018.05.28>
+**Launch**:
+_load_ jar from place <https://github.com/JMMC-OpenDev/OITools/releases/tag/v2018.05.28>
 
 _Call_: go to the folder of the downloaded jar, then type in shell:
 java -cp ./oitools-TRUNK.jar fr.jmmc.oitools.OIFitsProcessor <parameters>
