@@ -1,10 +1,17 @@
 **Launch**:
 
-_load_ jar from place <https://github.com/JMMC-OpenDev/OITools/releases/tag/v2018.05.28>
+_Download_ jar from place <https://github.com/JMMC-OpenDev/OITools/releases/>
 
-_Call_: go to the folder of the downloaded jar, then type in shell:
-java -cp ./oitools-TRUNK.jar fr.jmmc.oitools.OIFitsProcessor <parameters>
+_Call_: 
+*  type in shell:
+java -cp _path_/_to_/oitools-TRUNK.jar fr.jmmc.oitools.OIFitsProcessor <parameters>
 
+* HINT: you can define an alias as of:
+
+>     alias oip=$HOME/your-path//oitools-TRUNK.jar fr.jmmc.oitools.OIFitsProcessor
+>     alias oilist=oip list
+>     alias oiconvert=oip convert
+>     alias oimerge=oip merge
 
 _Parameters_ are: <command> <options>
 
