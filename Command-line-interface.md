@@ -1,15 +1,15 @@
 Launch:
 load jar from place <https://github.com/JMMC-OpenDev/OITools/releases/tag/v2018.05.28>
 
-Call: go to the folder of the downloaded jar, then type in shell:
+_Call_: go to the folder of the downloaded jar, then type in shell:
 java -cp ./oitools-TRUNK.jar fr.jmmc.oitools.OIFitsProcessor <parameters>
 
 
-Parameters are: <command> <options>
+_Parameters_ are: <command> <options>
 
-Available commands are: merge, list, convert.
+Available _commands_ are: merge, list, convert.
 
-For each options can have different usage:
+For each _options_ can have different usage:
 
 **merge** -o <output_file_path> input_file_location  [input_file_location …]
 	Input files have to be about one target, the same for all.
