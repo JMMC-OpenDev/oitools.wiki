@@ -27,7 +27,7 @@ Input files have to be about one target, the same for all.
 All Instruments and Arrays will be store in the output file. If same elements (same INSNAME or ARRNAME) are found in different file, the name of the second is changed by adding an index as suffix, and associated data are modified  to point on the new name.
 
 
-sample:
+samples:
 
     java -cp ./oitools-TRUNK.jar fr.jmmc.oitools.OIFitsProcessor list fileToList.oifits
     java -cp ./oitools-TRUNK.jar fr.jmmc.oitools.OIFitsProcessor convert -o convertedFile.oifits fileToConvert.oifits
