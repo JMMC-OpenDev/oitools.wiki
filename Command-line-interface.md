@@ -1,21 +1,41 @@
-**Launch**:
+Setup
+=====
 
-_Download_ jar from place <https://github.com/JMMC-OpenDev/OITools/releases/>
+1. _Download_ jar from place <https://github.com/JMMC-OpenDev/OITools/releases/>
 
-_Call_: 
+1. _Call_: 
 *  type in shell:
 java -cp _path_/_to_/oitools-TRUNK.jar fr.jmmc.oitools.OIFitsProcessor <parameters>
 
-* HINT: you can define an alias as of:
+* HINT: you can define aliases as of:
 
->     alias oip=java -cp $HOME/your-path/oitools-TRUNK.jar fr.jmmc.oitools.OIFitsProcessor
->     alias oilist=oip list
->     alias oiconvert=oip convert
->     alias oimerge=oip merge
+>     alias oip="java -cp ./oitools-TRUNK.jar fr.jmmc.oitools.OIFitsProcessor"
+>     alias oilist="oip list"
+>     alias oiconvert="oip convert"
+>     alias oimerge="oip merge"
 
 _Parameters_ are: <command> <options>
 
-Available _commands_ are:  `list`, `convert`, `merge`.
+Available _commands_ are:  `help`, `list`, `convert`, `merge`.
+
+To get the command help, just type `oip`:
+```
+oip
+No parameters given.
+--------------------------------------------------------------------------------------
+Usage: fr.jmmc.oitools.OIFitsProcessor command -o <path_output_file> <file locations>
+------------- Arguments help ---------------------------------------------------------
+| Key          Value           Description                                           |
+|------------------------------------------------------------------------------------|
+| command      merge          Merge several oifits files                         |
+| command      list           List content of several oifits files                |
+| command      convert        REmove unused data from file                       |
+| -o or -output <file_path>    Complete path, absolut or relative, for output file   |
+--------------------------------------------------------------------------------------
+```
+
+Usage
+=====
 
 For each _options_ can have different usage:
 
