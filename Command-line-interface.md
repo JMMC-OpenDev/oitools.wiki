@@ -27,10 +27,11 @@ Usage: fr.jmmc.oitools.OIFitsProcessor command -o <path_output_file> <file locat
 ------------- Arguments help ---------------------------------------------------------
 | Key          Value           Description                                           |
 |------------------------------------------------------------------------------------|
-| command      merge          Merge several oifits files                         |
-| command      list           List content of several oifits files                |
-| command      convert        REmove unused data from file                       |
-| -o or -output <file_path>    Complete path, absolut or relative, for output file   |
+| command      merge          Merge several oifits files                             |
+| command      list           List content of several oifits files                   |
+| command      convert        Remove unused data from file                           |
+| -o or -output <file_path>   Complete path, absolute or relative, for output file   |
+| option       -h or -help    Display this help message                              |
 --------------------------------------------------------------------------------------
 ```
 
