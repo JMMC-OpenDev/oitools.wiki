@@ -20,7 +20,7 @@ Available _commands_ are:  `help`, `list`, `convert`, `merge`.
 
 To get the command help, just type `oip`:
 ```
-oip
+$ oip
 No parameters given.
 --------------------------------------------------------------------------------------
 Usage: fr.jmmc.oitools.OIFitsProcessor command -o <path_output_file> <file locations>
