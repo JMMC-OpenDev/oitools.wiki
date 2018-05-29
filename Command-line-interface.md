@@ -8,12 +8,12 @@ Setup
 java -cp _path_/_to_/oitools-TRUNK.jar fr.jmmc.oitools.OIFitsProcessor <parameters>
 
 * HINT: you can define aliases as of:
-
->     alias oip="java -cp ./oitools-TRUNK.jar fr.jmmc.oitools.OIFitsProcessor"
->     alias oilist="oip list"
->     alias oiconvert="oip convert"
->     alias oimerge="oip merge"
-
+```
+alias oip="java -cp _path_/_to_//oitools-TRUNK.jar fr.jmmc.oitools.OIFitsProcessor"
+alias oilist="oip list"
+alias oiconvert="oip convert"
+alias oimerge="oip merge"
+```
 _Parameters_ are: <command> <options>
 
 Available _commands_ are:  `help`, `list`, `convert`, `merge`.
@@ -55,8 +55,8 @@ All Instruments and Arrays will be store in the output file. If same elements (s
 
 
 samples:
-
-    java -cp ./oitools-TRUNK.jar fr.jmmc.oitools.OIFitsProcessor list fileToList.oifits
-    java -cp ./oitools-TRUNK.jar fr.jmmc.oitools.OIFitsProcessor convert -o convertedFile.oifits fileToConvert.oifits
-    java -cp ./oitools-TRUNK.jar fr.jmmc.oitools.OIFitsProcessor merge -o mergedFile.oifits file1.oifits file2.oifits
-
+```
+java -cp ./oitools-TRUNK.jar fr.jmmc.oitools.OIFitsProcessor list fileToList.oifits
+java -cp ./oitools-TRUNK.jar fr.jmmc.oitools.OIFitsProcessor convert -o convertedFile.oifits fileToConvert.oifits
+java -cp ./oitools-TRUNK.jar fr.jmmc.oitools.OIFitsProcessor merge -o mergedFile.oifits file1.oifits file2.oifits
+```
