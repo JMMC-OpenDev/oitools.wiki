@@ -5,7 +5,7 @@ Setup
 
 1. _Call_: 
 *  type in shell:
-java -cp _path_/_to_/oitools-TRUNK.jar fr.jmmc.oitools.OIFitsProcessor _<parameters>_
+java -cp _path_/_to_/oitools-TRUNK.jar fr.jmmc.oitools.OIFitsProcessor _&lt;parameters&gt;_
 
 * HINT: you can define aliases as of:
 ```
