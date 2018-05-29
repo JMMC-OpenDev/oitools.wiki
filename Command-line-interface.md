@@ -9,7 +9,7 @@ java -cp _path_/_to_/oitools-TRUNK.jar fr.jmmc.oitools.OIFitsProcessor <paramete
 
 * HINT: you can define aliases as of:
 ```
-alias oip="java -cp _path_/_to_//oitools-TRUNK.jar fr.jmmc.oitools.OIFitsProcessor"
+alias oip="java -cp _path_/_to_/oitools-TRUNK.jar fr.jmmc.oitools.OIFitsProcessor"
 alias oilist="oip list"
 alias oiconvert="oip convert"
 alias oimerge="oip merge"
