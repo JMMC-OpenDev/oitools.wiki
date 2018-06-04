@@ -1,7 +1,7 @@
 Setup
 =====
 
-1. _Download_ jar from place <https://github.com/JMMC-OpenDev/OITools/releases/>
+1. _Download_ the last jar (`oitools-TRUNK.jar`) from release place <https://github.com/JMMC-OpenDev/OITools/releases/>
 
 1. _Call_: 
 *  type in shell:
