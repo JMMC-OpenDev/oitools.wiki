@@ -21,7 +21,6 @@ Available _commands_ are:  `help`, `list`, `convert`, `merge`.
 To get the command help, just type `oip`:
 ```
 $ oip
-No parameters given.
 --------------------------------------------------------------------------------------
 Usage: fr.jmmc.oitools.OIFitsProcessor command -o <path_output_file> <file locations>
 ------------- Arguments help ---------------------------------------------------------
@@ -29,14 +28,15 @@ Usage: fr.jmmc.oitools.OIFitsProcessor command -o <path_output_file> <file locat
 |------------------------------------------------------------------------------------|
 | command      help           Show this help                                         |
 | command      list           List content of several oifits files                   |
+| command      dump           Dump the given oifits files                           |
 | command      convert        Convert the given input file                           |
 | command      merge          Merge several oifits files                             |
 | -o or -output <file_path>   Complete path, absolute or relative, for output file   |
 | [-l] or [-log]              Enable logging (quiet by default)                      |
 | [-c] or [-check]            Check output file before writing                       |
-| [-insname]   <insname_value> Filter result on given insname                        |
+| [-target]    <target value>  Filter result on given target                         |
+| [-insname]   <insname value> Filter result on given insname                        |
 --------------------------------------------------------------------------------------
-
 ```
 
 Usage
@@ -47,17 +47,17 @@ For each _options_ can have different usage:
 
 **list** input_file_location  [input_file_location …]
 
-Display content of input file(s) in xml format
+Display the unified content of input file(s) in CSV format (granules like OiDB)
 
 **convert** -o  <output_file_path> input_file_location
 
-Load the input file in OITools object and write these object into output file. By this way a cleaning of the file is done.
+Load the input file in memory and write directly to the output file. By this way some cleanup (keywords, columns) is done.
 
 **merge** -o <output_file_path> input_file_location  [input_file_location …]
 
-Input files have to be about one target, the same for all.
-All Instruments and Arrays will be store in the output file. If same elements (same INSNAME or ARRNAME) are found in different file, the name of the second is changed by adding an index as suffix, and associated data are modified  to point on the new name.
-
+Merge multiple files with basic filter support (-insname and/or -target), targets are gathered and merged into a single OI_TARGET table.
+Only OI_WAVELENGTHS, OI_ARRAY and OI_CORR, corresponding to the selected data tables, will be stored in the output file. 
+If same elements (same INSNAME or ARRNAME or CORRNAME) are found in different file, the name of the second is changed by adding an index as suffix, and associated data are modified to point on the new name.
 
 samples:
 ```
