@@ -28,15 +28,21 @@ Usage: fr.jmmc.oitools.OIFitsProcessor command -o <path_output_file> <file locat
 |------------------------------------------------------------------------------------|
 | command      help           Show this help                                         |
 | command      list           List content of several oifits files                   |
+| command      list_baselines List baselines and triplets used by several oifits files      |
 | command      dump           Dump the given oifits files                            |
 | command      convert        Convert the given input file                           |
 | command      merge          Merge several oifits files                             |
-| -o or -output <file_path>   Complete path, absolute or relative, for output file   |
+|------------------------------------------------------------------------------------|
 | [-l] or [-log]              Enable logging (quiet by default)                      |
 | [-c] or [-check]            Check output file before writing                       |
-| [-target]   <target value>  Filter result on given target                          |
-| [-insname]  <insname value> Filter result on given insname                         |
-| [-night]    <night value>   Filter result on given night (integer)                 |
+| [-separation] <value>       Separation in arcsec for the target matcher            |
+| [-o] or [-output] <file_path> Complete path, absolute or relative, for output file |
+| [-target] <value>           Filter result on given Target                          |
+| [-insname] <value>          Filter result on given InsName                         |
+| [-night] <value>            Filter result on given Night (integer)                 |
+| [-baselines] <values>       Filter result on given Baselines or Triplets (comma-separated) |
+| [-mjds] <values>            Filter result on given MJD ranges (comma-separated pairs) |
+| [-wavelengths] <values>     Filter result on given wavelength ranges (comma-separated pairs) |
 --------------------------------------------------------------------------------------
 ```
 
