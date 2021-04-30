@@ -62,11 +62,39 @@ Load the input file in memory and write directly to the output file. By this way
 
 **merge** -o <output_file_path> input_file_location  [input_file_location …]
 
-Merge multiple files with basic filter support (-insname and/or -target), targets are gathered and merged into a single OI_TARGET table.
-Only OI_WAVELENGTHS, OI_ARRAY and OI_CORR, corresponding to the selected data tables, will be stored in the output file. 
-If same elements (same INSNAME or ARRNAME or CORRNAME) are found in different file, the name of the second is changed by adding an index as suffix, and associated data are modified to point on the new name.
+Merge multiple files with filter support, targets are gathered and merged into a single OI_TARGET table.
 
-samples:
+Only OI_WAVELENGTHS, OI_ARRAY and OI_CORR, corresponding to the selected data tables, will be stored in the output file. 
+
+If same elements (same INSNAME or ARRNAME or CORRNAME) are found in different file, the name of the second is changed by adding an index as suffix, and associated data are modified to point on the new name IF the table is really different (raw binary content comparison).
+
+Supported Filters:
+* -target <value>
+
+   Filter result on given Target, where <value> is a valid target UID (unique name)
+
+* -insname <value>
+
+   Filter result on given InsName, where <value> is a valid instrumentMode UID
+
+* -night <value>
+
+   Filter result on given Night (integer), like 57532 (rounded MJD value)
+
+* -baselines <values>
+
+   Filter result on given Baselines or Triplets (comma-separated), like 'A1-B1,C1-D2,A1-K0-G1'. Station order is important and must match those present in the OIFits files (for equivalent baselines or triplets, the first present baseline is considered as the reference value).
+
+* -mjds <values>
+
+   Filter result on given MJD ranges (comma-separated pairs), like '57396.231169,57396.23200' (min-max); multiple intervals are supported to extract data corresponding to the given MJD ranges, like '57396.231169,57396.23200,57397.1,57397.3'.
+
+* -wavelengths <values>
+
+   Filter result on given wavelength ranges (comma-separated pairs), like '2.1E-6,2.3E-6' (min-max); multiple intervals are supported to extract data corresponding to given wavelength ranges.
+
+
+Samples:
 ```
 java -cp ./oitools-TRUNK.jar fr.jmmc.oitools.OIFitsProcessor list fileToList.oifits
 java -cp ./oitools-TRUNK.jar fr.jmmc.oitools.OIFitsProcessor convert -o convertedFile.oifits fileToConvert.oifits
