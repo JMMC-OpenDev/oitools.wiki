@@ -100,3 +100,6 @@ java -cp ./oitools-TRUNK.jar fr.jmmc.oitools.OIFitsProcessor list fileToList.oif
 java -cp ./oitools-TRUNK.jar fr.jmmc.oitools.OIFitsProcessor convert -o convertedFile.oifits fileToConvert.oifits
 java -cp ./oitools-TRUNK.jar fr.jmmc.oitools.OIFitsProcessor merge -o mergedFile.oifits file1.oifits file2.oifits
 ```
+
+Note:
+   * Use the following java option '-Dtarget.matcher.dist=...' to change the crossmatch radius (10 as by default) used to consider targets as the same global target; for example: ```java -Dtarget.matcher.dist=60.0 -cp ./oitools-TRUNK.jar fr.jmmc.oitools.OIFitsProcessor ...```
